@@ -18,32 +18,32 @@
       ],
       "arch": "ARM64 / 通用",
       "minOs": "Android 8.0+",
-      "latestVersion": "2.21.1",
+      "latestVersion": "2.22.0",
       "updatedAt": "2026-11-29",
-      "fileSize": "157.2 MB",
-      "fileName": "ZERO-v2.21.1-release.apk",
-      "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.21.1/ZERO-v2.21.1-release.apk",
+      "fileSize": "157.3 MB",
+      "fileName": "ZERO-v2.22.0-release.apk",
+      "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.22.0/ZERO-v2.22.0-release.apk",
       "downloads": [
         {
           "platform": "Android",
           "label": "Android ARM64 · 精简版",
           "matcher": "-arm64.apk",
-          "fileName": "ZERO-v2.21.1-arm64.apk",
-          "fileSize": "69.6 MB",
-          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.21.1/ZERO-v2.21.1-arm64.apk",
-          "sha256": "0ba7924a5be1be8b18488f5670a45332ff8857a5c9d85855de444db78f7fb66a"
+          "fileName": "ZERO-v2.22.0-arm64.apk",
+          "fileSize": "69.8 MB",
+          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.22.0/ZERO-v2.22.0-arm64.apk",
+          "sha256": "a8b9f4eb5c1a83da02597990c2b969f14ce17f1983701f1b25452a6666bd6cf6"
         },
         {
           "platform": "Android",
           "label": "Android 通用版",
           "matcher": "-release.apk",
-          "fileName": "ZERO-v2.21.1-release.apk",
-          "fileSize": "157.2 MB",
-          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.21.1/ZERO-v2.21.1-release.apk",
-          "sha256": "395a1b8dc241d1d5d9a016d0431e216a02f8366a0fd425efc413b55bb7de538d"
+          "fileName": "ZERO-v2.22.0-release.apk",
+          "fileSize": "157.3 MB",
+          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.22.0/ZERO-v2.22.0-release.apk",
+          "sha256": "3134a257f795d6d0d9062db5d250d08bab2cf3d3a6cca524c3c47a9255f3c2ba"
         }
       ],
-      "sha256": "395a1b8dc241d1d5d9a016d0431e216a02f8366a0fd425efc413b55bb7de538d",
+      "sha256": "3134a257f795d6d0d9062db5d250d08bab2cf3d3a6cca524c3c47a9255f3c2ba",
       "iconType": "zero",
       "highlights": [
         "可扩展「执行主题引擎」：MONOLITH（纯黑呼吸光晕 + 全手势起步）与 RUNWAY（tnum 时间尺 + 比例色块 + NOW 瞄准框）零状态丢失一键 Crossfade 切换",
@@ -52,6 +52,16 @@
         "多端强迫症级精密整理：600dp 执行页居中约束 + 直板/折叠屏双栏/平板三栏 VAULT 整理库 + 30 秒清仓 + WebDAV + 日中韩英 4 语言"
       ],
       "releases": [
+        {
+          "version": "2.22.0",
+          "date": "2026-11-29",
+          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.22.0/ZERO-v2.22.0-release.apk",
+          "notes": [
+            "设置和 ATLAS 共用地图设置。Google 地图内置 Key，Mapbox 和高德分别从同一面板配置。自动切换高德默认开启。",
+            "地理围栏可在地图上选点，大陆高德模式支持地点与地址搜索。",
+            "手动选择高德，或自动模式下当前位置或目的地在中国大陆时，导航优先打开高德。未安装高德时打开高德网页目的地。"
+          ]
+        },
         {
           "version": "2.21.1",
           "date": "2026-11-29",

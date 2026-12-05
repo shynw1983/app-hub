@@ -18,32 +18,32 @@
       ],
       "arch": "ARM64 / 通用",
       "minOs": "Android 8.0+",
-      "latestVersion": "2.32.2",
+      "latestVersion": "2.32.3",
       "updatedAt": "2026-12-05",
       "fileSize": "157.8 MB",
-      "fileName": "ZERO-v2.32.2-release.apk",
-      "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.32.2/ZERO-v2.32.2-release.apk",
+      "fileName": "ZERO-v2.32.3-release.apk",
+      "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.32.3/ZERO-v2.32.3-release.apk",
       "downloads": [
         {
           "platform": "Android",
           "label": "Android ARM64 · 精简版",
           "matcher": "-arm64.apk",
-          "fileName": "ZERO-v2.32.2-arm64.apk",
-          "fileSize": "70.2 MB",
-          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.32.2/ZERO-v2.32.2-arm64.apk",
-          "sha256": "c302b1c40d33b2f3cfac18f83eb5f0875704a9b04f088a44ecbe184f0531a7e5"
+          "fileName": "ZERO-v2.32.3-arm64.apk",
+          "fileSize": "70.3 MB",
+          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.32.3/ZERO-v2.32.3-arm64.apk",
+          "sha256": "7bc8f73fcf50d006d3e370de9316e46ba43cff5775be6355c995f50ea50d2051"
         },
         {
           "platform": "Android",
           "label": "Android 通用版",
           "matcher": "-release.apk",
-          "fileName": "ZERO-v2.32.2-release.apk",
+          "fileName": "ZERO-v2.32.3-release.apk",
           "fileSize": "157.8 MB",
-          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.32.2/ZERO-v2.32.2-release.apk",
-          "sha256": "04a1d8b541c385844fd7745db31de7f4055bf656ec944ba01b0cb4d3014186f8"
+          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.32.3/ZERO-v2.32.3-release.apk",
+          "sha256": "8d1dc37dcde937a6c868964ff46865f7619d6eeddf7e034066bf08a58e4440c7"
         }
       ],
-      "sha256": "04a1d8b541c385844fd7745db31de7f4055bf656ec944ba01b0cb4d3014186f8",
+      "sha256": "8d1dc37dcde937a6c868964ff46865f7619d6eeddf7e034066bf08a58e4440c7",
       "iconType": "zero",
       "highlights": [
         "可扩展「执行主题引擎」：MONOLITH（纯黑呼吸光晕 + 全手势起步）与 RUNWAY（tnum 时间尺 + 比例色块 + NOW 瞄准框）零状态丢失一键 Crossfade 切换",
@@ -52,6 +52,15 @@
         "多端强迫症级精密整理：600dp 执行页居中约束 + 直板/折叠屏双栏/平板三栏 VAULT 整理库 + 30 秒清仓 + WebDAV + 日中韩英 4 语言"
       ],
       "releases": [
+        {
+          "version": "2.32.3",
+          "date": "2026-12-05",
+          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.32.3/ZERO-v2.32.3-release.apk",
+          "notes": [
+            "Android 可在手机上两个可写 Google 账号之间双向移动个人日程，保留重复起点和原有提醒。按账号显示目标日历，目标写入与原件移除一起完成。",
+            "已有日程的「移动到其他日历」默认折叠在备注下方。网页版及 iOS 的单条日程导出也收在编辑页下部。"
+          ]
+        },
         {
           "version": "2.32.2",
           "date": "2026-12-05",

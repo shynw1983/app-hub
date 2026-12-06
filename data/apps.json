@@ -18,32 +18,32 @@
       ],
       "arch": "ARM64 / 通用",
       "minOs": "Android 8.0+",
-      "latestVersion": "2.32.3",
-      "updatedAt": "2026-12-05",
+      "latestVersion": "2.32.4",
+      "updatedAt": "2026-12-06",
       "fileSize": "157.8 MB",
-      "fileName": "ZERO-v2.32.3-release.apk",
-      "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.32.3/ZERO-v2.32.3-release.apk",
+      "fileName": "ZERO-v2.32.4-release.apk",
+      "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.32.4/ZERO-v2.32.4-release.apk",
       "downloads": [
         {
           "platform": "Android",
           "label": "Android ARM64 · 精简版",
           "matcher": "-arm64.apk",
-          "fileName": "ZERO-v2.32.3-arm64.apk",
+          "fileName": "ZERO-v2.32.4-arm64.apk",
           "fileSize": "70.3 MB",
-          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.32.3/ZERO-v2.32.3-arm64.apk",
-          "sha256": "7bc8f73fcf50d006d3e370de9316e46ba43cff5775be6355c995f50ea50d2051"
+          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.32.4/ZERO-v2.32.4-arm64.apk",
+          "sha256": "6236769ddd305316dd782967f2cb31ba5377c5c7e8395ef34bb275fdfb61a213"
         },
         {
           "platform": "Android",
           "label": "Android 通用版",
           "matcher": "-release.apk",
-          "fileName": "ZERO-v2.32.3-release.apk",
+          "fileName": "ZERO-v2.32.4-release.apk",
           "fileSize": "157.8 MB",
-          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.32.3/ZERO-v2.32.3-release.apk",
-          "sha256": "8d1dc37dcde937a6c868964ff46865f7619d6eeddf7e034066bf08a58e4440c7"
+          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.32.4/ZERO-v2.32.4-release.apk",
+          "sha256": "5ed3a2c3c3e9bc424950908856a317980392239ee67a3d37db51c42cad918754"
         }
       ],
-      "sha256": "8d1dc37dcde937a6c868964ff46865f7619d6eeddf7e034066bf08a58e4440c7",
+      "sha256": "5ed3a2c3c3e9bc424950908856a317980392239ee67a3d37db51c42cad918754",
       "iconType": "zero",
       "highlights": [
         "可扩展「执行主题引擎」：MONOLITH（纯黑呼吸光晕 + 全手势起步）与 RUNWAY（tnum 时间尺 + 比例色块 + NOW 瞄准框）零状态丢失一键 Crossfade 切换",
@@ -52,6 +52,17 @@
         "多端强迫症级精密整理：600dp 执行页居中约束 + 直板/折叠屏双栏/平板三栏 VAULT 整理库 + 30 秒清仓 + WebDAV + 日中韩英 4 语言"
       ],
       "releases": [
+        {
+          "version": "2.32.4",
+          "date": "2026-12-06",
+          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.32.4/ZERO-v2.32.4-release.apk",
+          "notes": [
+            "创建下一期分期任务后自动重新同步地点标签地理围栏；在未填截止日期时支持直接切换待定提醒预设或关闭提醒。",
+            "强化设备日历跨账号移动：支持 Google 副日历 OWNER_ACCOUNT 归属识别、剥离跨账号不兼容的颜色字段、保留日程数值列类型，并在后续实例取消重复时保留当前打开的日期时间。",
+            "ZERO 日程移至设备日历不再在 SQLite 写事务内等待外部日历写入，新增日历提醒上限校验、按目标日历区分幂等标记并立即刷新日历视图。",
+            "支持 FY26 Q4、Quarter、Term、Part 等英文分期前缀识别，并修复网页端强制更新在离线缓存未切换时误判成功的问题与快录紧凑按钮边距。"
+          ]
+        },
         {
           "version": "2.32.3",
           "date": "2026-12-05",

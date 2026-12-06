@@ -18,32 +18,32 @@
       ],
       "arch": "ARM64 / 通用",
       "minOs": "Android 8.0+",
-      "latestVersion": "2.33.0",
-      "updatedAt": "2026-12-06",
+      "latestVersion": "2.33.1",
+      "updatedAt": "2026-12-07",
       "fileSize": "157.9 MB",
-      "fileName": "ZERO-v2.33.0-release.apk",
-      "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.0/ZERO-v2.33.0-release.apk",
+      "fileName": "ZERO-v2.33.1-release.apk",
+      "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.1/ZERO-v2.33.1-release.apk",
       "downloads": [
         {
           "platform": "Android",
           "label": "Android ARM64 · 精简版",
           "matcher": "-arm64.apk",
-          "fileName": "ZERO-v2.33.0-arm64.apk",
+          "fileName": "ZERO-v2.33.1-arm64.apk",
           "fileSize": "70.4 MB",
-          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.0/ZERO-v2.33.0-arm64.apk",
-          "sha256": "228706c372ca7e8f7857ce2e55c7ef01ff6cfb1d9b72ac4a58b7df39d242ee1a"
+          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.1/ZERO-v2.33.1-arm64.apk",
+          "sha256": "e9c6a1d7ede3ecad4c24dd8780fe6dcc60f91f30e503199c20e457e3d6af589f"
         },
         {
           "platform": "Android",
           "label": "Android 通用版",
           "matcher": "-release.apk",
-          "fileName": "ZERO-v2.33.0-release.apk",
+          "fileName": "ZERO-v2.33.1-release.apk",
           "fileSize": "157.9 MB",
-          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.0/ZERO-v2.33.0-release.apk",
-          "sha256": "6802d489094beebc39b992ccb647d0a174b3eab89240c52dc6f15d1a8b51d87b"
+          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.1/ZERO-v2.33.1-release.apk",
+          "sha256": "82d7102f1ba274a5623606ed03f35dba65f5b416178f7cf6ec774b608911a5cf"
         }
       ],
-      "sha256": "6802d489094beebc39b992ccb647d0a174b3eab89240c52dc6f15d1a8b51d87b",
+      "sha256": "82d7102f1ba274a5623606ed03f35dba65f5b416178f7cf6ec774b608911a5cf",
       "iconType": "zero",
       "highlights": [
         "可扩展「执行主题引擎」：MONOLITH（纯黑呼吸光晕 + 全手势起步）与 RUNWAY（tnum 时间尺 + 比例色块 + NOW 瞄准框）零状态丢失一键 Crossfade 切换",
@@ -52,6 +52,17 @@
         "多端强迫症级精密整理：600dp 执行页居中约束 + 直板/折叠屏双栏/平板三栏 VAULT 整理库 + 30 秒清仓 + WebDAV + 日中韩英 4 语言"
       ],
       "releases": [
+        {
+          "version": "2.33.1",
+          "date": "2026-12-07",
+          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.1/ZERO-v2.33.1-release.apk",
+          "notes": [
+            "Android 的 WebDAV 自动与手动备份绑定当前工作区。升级后请在需要备份的账号中重新填写 WebDAV 设置。",
+            "Android 与 Web 恢复个人备份时保留共享任务的评论和活动记录。重复接受旧邀请会保留当前协作权限。",
+            "修复私人日历订阅的首次生成、读取和重置。重置后旧链接失效。",
+            "网页退出账号时解除本机推送订阅，过滤前一账号的延迟通知。旧版订阅需在对应账号中重新启用。仅向受支持的推送服务发起请求。"
+          ]
+        },
         {
           "version": "2.33.0",
           "date": "2026-12-06",

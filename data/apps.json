@@ -18,32 +18,32 @@
       ],
       "arch": "ARM64 / 通用",
       "minOs": "Android 8.0+",
-      "latestVersion": "2.33.2",
+      "latestVersion": "2.33.3",
       "updatedAt": "2026-12-07",
       "fileSize": "157.9 MB",
-      "fileName": "ZERO-v2.33.2-release.apk",
-      "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.2/ZERO-v2.33.2-release.apk",
+      "fileName": "ZERO-v2.33.3-release.apk",
+      "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.3/ZERO-v2.33.3-release.apk",
       "downloads": [
         {
           "platform": "Android",
           "label": "Android ARM64 · 精简版",
           "matcher": "-arm64.apk",
-          "fileName": "ZERO-v2.33.2-arm64.apk",
+          "fileName": "ZERO-v2.33.3-arm64.apk",
           "fileSize": "70.4 MB",
-          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.2/ZERO-v2.33.2-arm64.apk",
-          "sha256": "ffd04a39f0241bc15a7b0072db26c80db58fb9445b64562d71085c503fa81863"
+          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.3/ZERO-v2.33.3-arm64.apk",
+          "sha256": "effeee04a18412b19f89912afc3f40e9810a095b0ac9b4c67bf98b78374197b4"
         },
         {
           "platform": "Android",
           "label": "Android 通用版",
           "matcher": "-release.apk",
-          "fileName": "ZERO-v2.33.2-release.apk",
+          "fileName": "ZERO-v2.33.3-release.apk",
           "fileSize": "157.9 MB",
-          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.2/ZERO-v2.33.2-release.apk",
-          "sha256": "93758bb1f0d083ceece2528baf9f80a362f9f91f5ae06a7b189bc4985e678429"
+          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.3/ZERO-v2.33.3-release.apk",
+          "sha256": "93b0856a28cfb695aeb8b8ca9c5b98ae07e34daf8b6884b64d7807ecf59685bf"
         }
       ],
-      "sha256": "93758bb1f0d083ceece2528baf9f80a362f9f91f5ae06a7b189bc4985e678429",
+      "sha256": "93b0856a28cfb695aeb8b8ca9c5b98ae07e34daf8b6884b64d7807ecf59685bf",
       "iconType": "zero",
       "highlights": [
         "可扩展「执行主题引擎」：MONOLITH（纯黑呼吸光晕 + 全手势起步）与 RUNWAY（tnum 时间尺 + 比例色块 + NOW 瞄准框）零状态丢失一键 Crossfade 切换",
@@ -52,6 +52,19 @@
         "多端强迫症级精密整理：600dp 执行页居中约束 + 直板/折叠屏双栏/平板三栏 VAULT 整理库 + 30 秒清仓 + WebDAV + 日中韩英 4 语言"
       ],
       "releases": [
+        {
+          "version": "2.33.3",
+          "date": "2026-12-07",
+          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.3/ZERO-v2.33.3-release.apk",
+          "notes": [
+            "Web 和 iOS 推送可回补近 60 分钟的提醒。重复日程按设备时区计算，每台设备独立记录结果并重试临时失败。",
+            "私人日历订阅按当地钟点显示任务计划，只有显式设置提醒的日程才会导出闹钟。",
+            "无日期的项目保存为模板时，Android 和 Web 都保留子任务的相对计划和截止日期。",
+            "修复双端同步已保存筛选时丢失的已完成、逾期和分配给我条件，兼容旧版筛选值。",
+            "批量移动、打标签和改期跳过只读任务。移动分支时也检查子任务权限。",
+            "修复 Web 和 iOS 循环任务从第二期起无法单独删除附加提醒、附件和评论的问题。"
+          ]
+        },
         {
           "version": "2.33.2",
           "date": "2026-12-07",

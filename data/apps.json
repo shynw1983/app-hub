@@ -18,32 +18,32 @@
       ],
       "arch": "ARM64 / 通用",
       "minOs": "Android 8.0+",
-      "latestVersion": "2.33.3",
+      "latestVersion": "2.33.4",
       "updatedAt": "2026-12-07",
       "fileSize": "157.9 MB",
-      "fileName": "ZERO-v2.33.3-release.apk",
-      "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.3/ZERO-v2.33.3-release.apk",
+      "fileName": "ZERO-v2.33.4-release.apk",
+      "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.4/ZERO-v2.33.4-release.apk",
       "downloads": [
         {
           "platform": "Android",
           "label": "Android ARM64 · 精简版",
           "matcher": "-arm64.apk",
-          "fileName": "ZERO-v2.33.3-arm64.apk",
+          "fileName": "ZERO-v2.33.4-arm64.apk",
           "fileSize": "70.4 MB",
-          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.3/ZERO-v2.33.3-arm64.apk",
-          "sha256": "effeee04a18412b19f89912afc3f40e9810a095b0ac9b4c67bf98b78374197b4"
+          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.4/ZERO-v2.33.4-arm64.apk",
+          "sha256": "e486207783d164f22d5c1e39f5b374dc8cca59e0338aca7397a10f027b1e94c0"
         },
         {
           "platform": "Android",
           "label": "Android 通用版",
           "matcher": "-release.apk",
-          "fileName": "ZERO-v2.33.3-release.apk",
+          "fileName": "ZERO-v2.33.4-release.apk",
           "fileSize": "157.9 MB",
-          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.3/ZERO-v2.33.3-release.apk",
-          "sha256": "93b0856a28cfb695aeb8b8ca9c5b98ae07e34daf8b6884b64d7807ecf59685bf"
+          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.4/ZERO-v2.33.4-release.apk",
+          "sha256": "d93b0f5fd0a903f4b4da96a5da268e48a0f20003584928a2a3657a230b64aba6"
         }
       ],
-      "sha256": "93b0856a28cfb695aeb8b8ca9c5b98ae07e34daf8b6884b64d7807ecf59685bf",
+      "sha256": "d93b0f5fd0a903f4b4da96a5da268e48a0f20003584928a2a3657a230b64aba6",
       "iconType": "zero",
       "highlights": [
         "可扩展「执行主题引擎」：MONOLITH（纯黑呼吸光晕 + 全手势起步）与 RUNWAY（tnum 时间尺 + 比例色块 + NOW 瞄准框）零状态丢失一键 Crossfade 切换",
@@ -52,6 +52,15 @@
         "多端强迫症级精密整理：600dp 执行页居中约束 + 直板/折叠屏双栏/平板三栏 VAULT 整理库 + 30 秒清仓 + WebDAV + 日中韩英 4 语言"
       ],
       "releases": [
+        {
+          "version": "2.33.4",
+          "date": "2026-12-07",
+          "downloadUrl": "https://github.com/shynw1983/zero/releases/download/v2.33.4/ZERO-v2.33.4-release.apk",
+          "notes": [
+            "新增「关闭 / 轻柔 / 标准 / 强劲」四档触控震动强度设置（默认「标准」，支持切换即刻震动预览），双端设置页交互同步更新。",
+            "增强 Android 线性马达默认脉冲时长与振幅（API 33+ 启用触控震动属性），向下兼容既有震动开关配置。"
+          ]
+        },
         {
           "version": "2.33.3",
           "date": "2026-12-07",
